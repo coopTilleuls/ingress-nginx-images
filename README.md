@@ -7,7 +7,7 @@ The fork publishes source releases with NGINX security patches but no images. Th
 - `ghcr.io/cooptilleuls/ingress-nginx-controller:<version>`
 - `ghcr.io/cooptilleuls/ingress-nginx-base:<version>` (the NGINX base the controller is built on)
 
-Images carry SBOM and provenance attestations and are signed with cosign (keyless).
+New fork releases are picked up within an hour. Images carry SBOM and provenance attestations and are signed with cosign (keyless).
 
 This is an unofficial, best-effort build, not affiliated with Chainguard or the Kubernetes project.
 
